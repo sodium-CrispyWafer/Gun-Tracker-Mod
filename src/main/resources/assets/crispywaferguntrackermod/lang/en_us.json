@@ -1,0 +1,10 @@
+{
+  "key.crispywaferguntrackermod.toggle_aim": "Toggle Continuous Aim",
+  "key.crispywaferguntrackermod.flick": "Hold to Flick Aim",
+  "key.categories.crispywaferguntrackermod": "CrispyWafer Gun Tracker",
+  "crispywaferguntrackermod.config.title": "CrispyWafer Gun Tracker Settings",
+  "crispywaferguntrackermod.config.continuous_speed": "Continuous Aim Speed",
+  "crispywaferguntrackermod.config.flick_speed": "Flick Speed",
+  "crispywaferguntrackermod.config.flick_return_speed": "Return Speed",
+  "crispywaferguntrackermod.config.aim_substeps": "Smooth Sub-steps (2-8)"
+}

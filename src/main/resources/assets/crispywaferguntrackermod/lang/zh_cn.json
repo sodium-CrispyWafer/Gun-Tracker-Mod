@@ -1,0 +1,10 @@
+{
+  "key.crispywaferguntrackermod.toggle_aim": "切换持续瞄准",
+  "key.crispywaferguntrackermod.flick": "按住甩枪瞄准",
+  "key.categories.crispywaferguntrackermod": "CrispyWafer 枪械追踪",
+  "crispywaferguntrackermod.config.title": "CrispyWafer 枪械追踪设置",
+  "crispywaferguntrackermod.config.continuous_speed": "持续瞄准速度",
+  "crispywaferguntrackermod.config.flick_speed": "甩枪速度",
+  "crispywaferguntrackermod.config.flick_return_speed": "归位速度",
+  "crispywaferguntrackermod.config.aim_substeps": "平滑子步数 (2-8)"
+}

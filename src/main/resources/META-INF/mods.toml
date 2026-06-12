@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47, 48)"   # 或者直接写 "40.2.0"
+license="All rights reserved"
+
+[[mods]]
+modId="crispywaferguntrackermod"
+version="1.0.0"
+displayName="CrispyWafer Gun Tracker Mod"
+description='''
+A client-side mod that provides auto-aim (head tracking) and flick-shot features.
+Works only on client, does not require server installation.
+'''
+authors="CrispyWafer"
+displayTest="IGNORE_SERVER_VERSION"
+
+[[dependencies.crispywaferguntrackermod]]
+modId="forge"
+mandatory=true
+versionRange="[47,48)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.crispywaferguntrackermod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="CLIENT"
